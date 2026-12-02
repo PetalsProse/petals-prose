@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | PETALS & PROSE</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+  <header class="admin-header">
+    <a href="index.html" class="brand">PETALS <span>&</span> PROSE</a>
+    <span class="admin-label">ADMINISTRATION</span>
+  </header>
+
+  <main class="admin-container">
+
+    <!-- LOGIN -->
+    <section id="loginSection" class="login-panel">
+      <p class="eyebrow">PRIVATE ACCESS</p>
+      <h1>Welcome <em>back.</em></h1>
+      <p class="subtitle">Sign in to manage your poetry library.</p>
+
+      <form id="loginForm">
+        <label for="adminEmail">Email</label>
+        <input
+          type="email"
+          id="adminEmail"
+          required
+          autocomplete="username"
+          placeholder="Your admin email"
+        >
+
+        <label for="adminPassword">Password</label>
+        <input
+          type="password"
+          id="adminPassword"
+          required
+          autocomplete="current-password"
+          placeholder="Your password"
+        >
+
+        <button type="submit" id="loginButton" class="primary-button">
+          Sign in ↗
+        </button>
+
+        <p id="loginMessage" class="message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboardSection" hidden>
+
+      <div class="dashboard-heading">
+        <div>
+          <p class="eyebrow">YOUR CONTROL ROOM</p>
+          <h1>Poetry <em>library.</em></h1>
+          <p class="subtitle">Manage the words shared with your community.</p>
+        </div>
+
+        <button id="logoutButton" class="logout-button">
+          Log out
+        </button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span>Total poems</span>
+          <strong id="totalCount">0</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Published</span>
+          <strong id="publishedCount">0</strong>
+        </div>
+      </div>
+
+      <div class="library-controls">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search title or pen name..."
+        >
+
+        <select id="categoryFilter">
+          <option value="all">All genres</option>
+          <option>Love & Romance</option>
+          <option>Heartbreak</option>
+          <option>Friendship</option>
+          <option>Nature</option>
+          <option>Dark Poetry</option>
+          <option>Hope & Healing</option>
+          <option>Nostalgia</option>
+          <option>Self-Discovery</option>
+          <option>Life & Reflections</option>
+          <option>Free Verse</option>
+          <option>Haiku</option>
+          <option>Sonnet</option>
+        </select>
+
+        <button id="refreshButton" class="refresh-button">
+          ↻ Refresh
+        </button>
+      </div>
+
+      <p id="dashboardMessage" class="message" aria-live="polite"></p>
+
+      <div id="poemList" class="poem-list"></div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    PETALS & PROSE · ADMIN PANEL
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="admin.js"></script>
+
+</body>
+</html>
+

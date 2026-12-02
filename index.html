@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PETALS & PROSE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">PETALS <span>&</span> PROSE</a>
+  <nav>
+    <a href="#discover">Discover</a>
+    <a href="#about">Our Story</a>
+    <button id="openWritingStudio" class="nav-button">Write with us ↗</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-stickers" aria-hidden="true">
+  <span>✿</span>
+  <span>♡</span>
+  <span>✧</span>
+</div>
+  <p class="eyebrow">A SOFT CORNER FOR ALL THE POETS AND THEIR POEMS.</p>
+  <h1>Some feelings<br>deserve <em>words.</em></h1>
+  <p class="hero-description">
+    Read a little. Write a little. Share a piece of your world.
+  </p>
+  <a href="#discover" class="primary-button">Explore the library ↗</a>
+</section>
+
+<section class="about" id="about">
+  <p class="eyebrow">THE IDEA</p>
+  <h2>Every voice has a story.<br><em>Every story deserves a reader.</em></h2>
+  <p>
+    PETALS & PROSE is an independent writing community
+    where you can share your work under a pen name,
+    discover new voices and find inspiration.
+  </p>
+</section>
+
+<section class="discover" id="discover">
+  <p class="eyebrow">THE LIBRARY</p>
+  <h2>Discover something <em>beautiful.</em></h2>
+
+  
+<div class="filters">
+  <button class="filter-btn active" data-filter="all">All Poetry</button>
+  <button class="filter-btn" data-filter="love">Love & Romance</button>
+  <button class="filter-btn" data-filter="heartbreak">Heartbreak</button>
+  <button class="filter-btn" data-filter="friendship">Friendship</button>
+  <button class="filter-btn" data-filter="nature">Nature</button>
+  <button class="filter-btn" data-filter="dark">Dark Poetry</button>
+  <button class="filter-btn" data-filter="hope">Hope & Healing</button>
+  <button class="filter-btn" data-filter="nostalgia">Nostalgia</button>
+  <button class="filter-btn" data-filter="identity">Self-Discovery</button>
+  <button class="filter-btn" data-filter="reflection">Life & Reflections</button>
+  <button class="filter-btn" data-filter="free-verse">Free Verse</button>
+</div>
+
+
+    <div class="writing-grid" id="writingGrid">
+    <p id="emptyLibrary">New stories will appear here soon.</p>
+  </div>
+
+  <div class="see-more-container">
+    <a href="library.html" class="see-more">
+      Explore the entire library ↗
+    </a>
+  </div>
+</section>
+
+<section class="spotlight">
+  <p class="eyebrow">A COMMUNITY OF CREATORS</p>
+  <h2>Every voice has<br><em>a place here.</em></h2>
+  <button class="primary-button" id="openWritingStudio">
+    Share your writing ↗
+  </button>
+</section>
+
+<footer>
+  <a href="#" class="logo">PETALS <span>&</span> PROSE</a>
+  <p>A little space for a lot of words.</p>
+  <p>© <span id="year"></span> PETALS & PROSE</p>
+</footer>
+
+<!-- WRITING STUDIO -->
+
+<div class="writing-studio" id="writingStudio" aria-hidden="true">
+  <div class="studio-panel">
+    <button class="close-button" id="closeWritingStudio">✕</button>
+
+    <p class="eyebrow">YOUR CREATIVE SPACE</p>
+    <h2>Let your words <em>bloom.</em></h2>
+    <p>Share your work with the PETALS & PROSE community.</p>
+
+    <form id="submissionForm">
+      <label for="penName">Pen name</label>
+      <input id="penName" type="text" maxlength="40" required
+        placeholder="Your chosen identity">
+
+      <label for="writingTitle">Title</label>
+      <input id="writingTitle" type="text" maxlength="100" required
+        placeholder="Give your writing a title">
+
+      
+<label for="writingCategory">Poetry genre</label>
+<select id="writingCategory" required>
+  <option value="Love & Romance">Love & Romance</option>
+  <option value="Heartbreak">Heartbreak</option>
+  <option value="Friendship">Friendship</option>
+  <option value="Nature">Nature</option>
+  <option value="Dark Poetry">Dark Poetry</option>
+  <option value="Hope & Healing">Hope & Healing</option>
+  <option value="Nostalgia">Nostalgia</option>
+  <option value="Self-Discovery">Self-Discovery</option>
+  <option value="Life & Reflections">Life & Reflections</option>
+  <option value="Free Verse">Free Verse</option>
+</select>
+
+
+      <label for="writingContent">Your writing</label>
+      <textarea id="writingContent" rows="12" maxlength="10000"
+        required placeholder="Begin anywhere..."></textarea>
+
+      <button type="submit" class="primary-button">
+        Publish your writing ↗
+      </button>
+
+      <p id="submissionMessage" aria-live="polite"></p>
+    </form>
+  </div>
+</div>
+
+<!-- READING MODAL -->
+
+<div class="reading-modal" id="readingModal" aria-hidden="true">
+  <div class="reading-panel">
+    <button class="close-button" id="closeReading">✕</button>
+    <p id="modalCategory"></p>
+    <h2 id="modalTitle"></h2>
+    <p id="modalAuthor"></p>
+    <div id="modalText"></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

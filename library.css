@@ -1,0 +1,127 @@
+
+.library-header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ded3cb;
+}
+
+.library-header a {
+  color: #633642;
+  text-decoration: none;
+}
+
+.library-brand {
+  font-family: Georgia, serif;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.library-page {
+  width: min(1100px, 90%);
+  margin: 65px auto;
+}
+
+.library-eyebrow {
+  color: #a16b73;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+.library-page h1 {
+  color: #633642;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 48px);
+  font-weight: normal;
+}
+
+#libraryDescription {
+  color: #897875;
+  margin-bottom: 35px;
+}
+
+#libraryMessage {
+  text-align: center;
+  color: #897875;
+  margin: 40px 0;
+}
+
+@media(max-width: 600px) {
+  .library-page {
+    margin: 35px auto;
+  }
+}
+
+.see-more-container {
+  text-align: center;
+  margin: 38px 0 15px;
+}
+
+.see-more {
+  display: inline-block;
+  color: #713d4a;
+  text-decoration: none;
+  border-bottom: 1px solid #b98b91;
+  padding: 10px 4px;
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.see-more:hover {
+  color: #a16b73;
+  letter-spacing: 2px;
+}
+
+/* LIBRARY DECORATIVE STICKERS */
+
+.library-page {
+  position: relative;
+}
+
+.library-stickers {
+  position: absolute;
+  top: 20px;
+  right: 5%;
+  display: flex;
+  gap: 18px;
+  pointer-events: none;
+}
+
+.sticker {
+  display: inline-block;
+  color: #a16b73;
+  font-size: 29px;
+}
+
+.sticker-one {
+  transform: rotate(-15deg);
+}
+
+.sticker-two {
+  color: #bd8992;
+  transform: rotate(12deg);
+}
+
+.sticker-three {
+  color: #b69a70;
+  transform: rotate(-10deg);
+}
+
+.sticker-four {
+  color: #98616b;
+  transform: rotate(18deg);
+}
+
+@media(max-width: 600px) {
+  .library-stickers {
+    top: 0;
+    right: 0;
+    gap: 9px;
+  }
+
+  .sticker {
+    font-size: 21px;
+  }
+}
